@@ -10,11 +10,25 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 3, B-DUL THEODOR PALLADY, NR.51 N, CLĂDIREA C6. CORP A |
 | Website | [https://www.metro.ro](https://www.metro.ro) |
 | Careers | [https://cariere.metro.ro/jobs](https://cariere.metro.ro/jobs) |
-| Last Scraped | 2026-12-03 |
+| Last Scraped | 2026-12-04 |
 
 ## Current Job Listings (14)
 
-_Generated: 2026-12-03T06:02:55.817Z_
+_Generated: 2026-12-04T14:12:33.716Z_
+
+### Commercial Assistant
+
+- **URL:** [https://cariere.metro.ro/job/commercial-assistant-in-bulevardul-theodor-pallady-bucuresti-jid-35887](https://cariere.metro.ro/job/commercial-assistant-in-bulevardul-theodor-pallady-bucuresti-jid-35887)
+- **Location:** România
+- **Tags:** category management purchasing
+- **Status:** scraped
+
+### Administrative Assistant (fixed-term)
+
+- **URL:** [https://cariere.metro.ro/job/administrative-assistant-fixed-term-in-bulevardul-theodor-pallady-bucuresti-jid-35886](https://cariere.metro.ro/job/administrative-assistant-fixed-term-in-bulevardul-theodor-pallady-bucuresti-jid-35886)
+- **Location:** România
+- **Tags:** category management purchasing
+- **Status:** scraped
 
 ### Consilier Vanzari Senior
 
@@ -84,20 +98,6 @@ _Generated: 2026-12-03T06:02:55.817Z_
 - **URL:** [https://cariere.metro.ro/job/verificator-in-soseaua-stefanesti-stefanestii-de-jos-jid-34217](https://cariere.metro.ro/job/verificator-in-soseaua-stefanesti-stefanestii-de-jos-jid-34217)
 - **Location:** România
 - **Tags:** logistics supply chain
-- **Status:** scraped
-
-### Lucrator comercial/ Casier - METRO Deva
-
-- **URL:** [https://cariere.metro.ro/job/lucrator-comercial-casier-metro-deva-in-calea-zarandului-deva-jid-31216](https://cariere.metro.ro/job/lucrator-comercial-casier-metro-deva-in-calea-zarandului-deva-jid-31216)
-- **Location:** România
-- **Tags:** store
-- **Status:** scraped
-
-### Tax Manager
-
-- **URL:** [https://cariere.metro.ro/job/tax-manager-in-bulevardul-theodor-pallady-bucuresti-jid-29499](https://cariere.metro.ro/job/tax-manager-in-bulevardul-theodor-pallady-bucuresti-jid-29499)
-- **Location:** România
-- **Tags:** financiar
 - **Status:** scraped
 
 ### LUCRATOR COMERCIAL
