@@ -10,22 +10,29 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 3, B-DUL THEODOR PALLADY, NR.51 N, CLĂDIREA C6. CORP A |
 | Website | [https://www.metro.ro](https://www.metro.ro) |
 | Careers | [https://cariere.metro.ro/jobs](https://cariere.metro.ro/jobs) |
-| Last Scraped | 2026-12-09 |
+| Last Scraped | 2026-12-10 |
 
 ## Current Job Listings (14)
 
-_Generated: 2026-12-09T19:51:27.736Z_
+_Generated: 2026-12-10T21:50:55.595Z_
 
-### Commercial Assistant
+### Project Specialist
 
-- **URL:** [https://cariere.metro.ro/job/commercial-assistant-in-bulevardul-theodor-pallady-bucuresti-jid-35887](https://cariere.metro.ro/job/commercial-assistant-in-bulevardul-theodor-pallady-bucuresti-jid-35887)
+- **URL:** [https://cariere.metro.ro/job/project-specialist-in-bulevardul-theodor-pallady-bucuresti-jid-35960](https://cariere.metro.ro/job/project-specialist-in-bulevardul-theodor-pallady-bucuresti-jid-35960)
 - **Location:** România
-- **Tags:** category management purchasing
+- **Tags:** financiar
 - **Status:** scraped
 
 ### Administrative Assistant (fixed-term)
 
 - **URL:** [https://cariere.metro.ro/job/administrative-assistant-fixed-term-in-bulevardul-theodor-pallady-bucuresti-jid-35886](https://cariere.metro.ro/job/administrative-assistant-fixed-term-in-bulevardul-theodor-pallady-bucuresti-jid-35886)
+- **Location:** România
+- **Tags:** category management purchasing
+- **Status:** scraped
+
+### Commercial Assistant
+
+- **URL:** [https://cariere.metro.ro/job/commercial-assistant-in-bulevardul-theodor-pallady-bucuresti-jid-35887](https://cariere.metro.ro/job/commercial-assistant-in-bulevardul-theodor-pallady-bucuresti-jid-35887)
 - **Location:** România
 - **Tags:** category management purchasing
 - **Status:** scraped
@@ -91,13 +98,6 @@ _Generated: 2026-12-09T19:51:27.736Z_
 - **URL:** [https://cariere.metro.ro/job/preparator-produse-alimentare-proaspete-in-soseaua-stefanesti-stefanestii-de-jos-jid-34219](https://cariere.metro.ro/job/preparator-produse-alimentare-proaspete-in-soseaua-stefanesti-stefanestii-de-jos-jid-34219)
 - **Location:** România
 - **Tags:** quality assurance
-- **Status:** scraped
-
-### Verificator
-
-- **URL:** [https://cariere.metro.ro/job/verificator-in-soseaua-stefanesti-stefanestii-de-jos-jid-34217](https://cariere.metro.ro/job/verificator-in-soseaua-stefanesti-stefanestii-de-jos-jid-34217)
-- **Location:** România
-- **Tags:** logistics supply chain
 - **Status:** scraped
 
 ### LUCRATOR COMERCIAL
