@@ -10,11 +10,11 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 3, B-DUL THEODOR PALLADY, NR.51 N, CLĂDIREA C6. CORP A |
 | Website | [https://www.metro.ro](https://www.metro.ro) |
 | Careers | [https://cariere.metro.ro/jobs](https://cariere.metro.ro/jobs) |
-| Last Scraped | 2026-12-10 |
+| Last Scraped | 2026-12-11 |
 
 ## Current Job Listings (14)
 
-_Generated: 2026-12-10T21:50:55.595Z_
+_Generated: 2026-12-11T22:45:20.813Z_
 
 ### Project Specialist
 
@@ -65,13 +65,6 @@ _Generated: 2026-12-10T21:50:55.595Z_
 - **Tags:** sales force
 - **Status:** scraped
 
-### Lucrator comercial
-
-- **URL:** [https://cariere.metro.ro/job/lucrator-comercial-in-bulevardul-1-decembrie-1918-5-suceava-jid-35533](https://cariere.metro.ro/job/lucrator-comercial-in-bulevardul-1-decembrie-1918-5-suceava-jid-35533)
-- **Location:** România
-- **Tags:** comercial
-- **Status:** scraped
-
 ### Lucrator comercial-Picker\_Departament Executie Livrari\_Metro Sibiu
 
 - **URL:** [https://cariere.metro.ro/job/lucrator-comercial-picker-departament-executie-livrari-metro-sibiu-in-soseaua-alba-iulia-79a-sibiu-jid-35227](https://cariere.metro.ro/job/lucrator-comercial-picker-departament-executie-livrari-metro-sibiu-in-soseaua-alba-iulia-79a-sibiu-jid-35227)
@@ -98,6 +91,13 @@ _Generated: 2026-12-10T21:50:55.595Z_
 - **URL:** [https://cariere.metro.ro/job/preparator-produse-alimentare-proaspete-in-soseaua-stefanesti-stefanestii-de-jos-jid-34219](https://cariere.metro.ro/job/preparator-produse-alimentare-proaspete-in-soseaua-stefanesti-stefanestii-de-jos-jid-34219)
 - **Location:** România
 - **Tags:** quality assurance
+- **Status:** scraped
+
+### Verificator
+
+- **URL:** [https://cariere.metro.ro/job/verificator-in-soseaua-stefanesti-stefanestii-de-jos-jid-34217](https://cariere.metro.ro/job/verificator-in-soseaua-stefanesti-stefanestii-de-jos-jid-34217)
+- **Location:** România
+- **Tags:** logistics supply chain
 - **Status:** scraped
 
 ### LUCRATOR COMERCIAL
