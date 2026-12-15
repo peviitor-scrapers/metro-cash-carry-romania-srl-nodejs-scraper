@@ -7,14 +7,28 @@
 | CIF | 8119423 |
 | Brand | METRO |
 | Status | activ |
-| Location | MUNICIPIUL BUCUREŞTI, SECTOR 3, B-DUL THEODOR PALLADY, NR.51 N, CLĂDIREA C6. CORP A |
+| Location | București |
 | Website | [https://www.metro.ro](https://www.metro.ro) |
 | Careers | [https://cariere.metro.ro/jobs](https://cariere.metro.ro/jobs) |
-| Last Scraped | 2026-12-13 |
+| Last Scraped | 2026-12-15 |
 
 ## Current Job Listings (14)
 
-_Generated: 2026-12-13T20:46:31.346Z_
+_Generated: 2026-12-15T00:14:05.661Z_
+
+### Consilier Vanzari Senior
+
+- **URL:** [https://cariere.metro.ro/job/consilier-vanzari-senior-in-soseaua-alba-iulia-sibiu-jid-35994](https://cariere.metro.ro/job/consilier-vanzari-senior-in-soseaua-alba-iulia-sibiu-jid-35994)
+- **Location:** România
+- **Tags:** store
+- **Status:** scraped
+
+### Events Manager (fixed-term)
+
+- **URL:** [https://cariere.metro.ro/job/events-manager-fixed-term-in-bulevardul-theodor-pallady-bucuresti-jid-35991](https://cariere.metro.ro/job/events-manager-fixed-term-in-bulevardul-theodor-pallady-bucuresti-jid-35991)
+- **Location:** România
+- **Tags:** marketing pr
+- **Status:** scraped
 
 ### Project Specialist
 
@@ -82,20 +96,6 @@ _Generated: 2026-12-13T20:46:31.346Z_
 ### Coordonator Platformă Produse Alimentare Proaspete
 
 - **URL:** [https://cariere.metro.ro/job/coordonator-platforma-produse-alimentare-proaspete-in-soseaua-stefanesti-stefanestii-de-jos-jid-34220](https://cariere.metro.ro/job/coordonator-platforma-produse-alimentare-proaspete-in-soseaua-stefanesti-stefanestii-de-jos-jid-34220)
-- **Location:** România
-- **Tags:** logistics supply chain
-- **Status:** scraped
-
-### Preparator Produse Alimentare Proaspete
-
-- **URL:** [https://cariere.metro.ro/job/preparator-produse-alimentare-proaspete-in-soseaua-stefanesti-stefanestii-de-jos-jid-34219](https://cariere.metro.ro/job/preparator-produse-alimentare-proaspete-in-soseaua-stefanesti-stefanestii-de-jos-jid-34219)
-- **Location:** România
-- **Tags:** quality assurance
-- **Status:** scraped
-
-### Verificator
-
-- **URL:** [https://cariere.metro.ro/job/verificator-in-soseaua-stefanesti-stefanestii-de-jos-jid-34217](https://cariere.metro.ro/job/verificator-in-soseaua-stefanesti-stefanestii-de-jos-jid-34217)
 - **Location:** România
 - **Tags:** logistics supply chain
 - **Status:** scraped
