@@ -14,7 +14,7 @@
 
 ## Current Job Listings (14)
 
-_Generated: 2026-12-16T01:49:58.543Z_
+_Generated: 2026-12-16T16:37:44.178Z_
 
 ### Consilier Vanzari Senior
 
