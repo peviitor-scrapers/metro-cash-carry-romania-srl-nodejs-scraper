@@ -7,14 +7,14 @@
 | CIF | 8119423 |
 | Brand | METRO |
 | Status | activ |
-| Location | București |
+| Location | MUNICIPIUL BUCUREŞTI, SECTOR 3, B-DUL THEODOR PALLADY, NR.51 N, CLĂDIREA C6. CORP A |
 | Website | [https://www.metro.ro](https://www.metro.ro) |
 | Careers | [https://cariere.metro.ro/jobs](https://cariere.metro.ro/jobs) |
-| Last Scraped | 2026-12-15 |
+| Last Scraped | 2026-12-16 |
 
 ## Current Job Listings (14)
 
-_Generated: 2026-12-15T00:14:05.661Z_
+_Generated: 2026-12-16T01:49:58.543Z_
 
 ### Consilier Vanzari Senior
 
