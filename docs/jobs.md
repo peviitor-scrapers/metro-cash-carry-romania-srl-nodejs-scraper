@@ -10,11 +10,25 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 3, B-DUL THEODOR PALLADY, NR.51 N, CLĂDIREA C6. CORP A |
 | Website | [https://www.metro.ro](https://www.metro.ro) |
 | Careers | [https://cariere.metro.ro/jobs](https://cariere.metro.ro/jobs) |
-| Last Scraped | 2026-12-16 |
+| Last Scraped | 2026-12-17 |
 
 ## Current Job Listings (14)
 
-_Generated: 2026-12-16T16:37:44.178Z_
+_Generated: 2026-12-17T12:14:29.811Z_
+
+### Agent Vanzari Horeca - judetul Caras Severin
+
+- **URL:** [https://cariere.metro.ro/job/agent-vanzari-horeca-judetul-caras-severin-in-calea-torontalului-timisoara-jid-34632](https://cariere.metro.ro/job/agent-vanzari-horeca-judetul-caras-severin-in-calea-torontalului-timisoara-jid-34632)
+- **Location:** România
+- **Tags:** sales force
+- **Status:** scraped
+
+### Lucrător comercial/ Casier (METRO Deva)
+
+- **URL:** [https://cariere.metro.ro/job/lucrator-comercial-casier-metro-deva-in-calea-zarandului-deva-jid-31216](https://cariere.metro.ro/job/lucrator-comercial-casier-metro-deva-in-calea-zarandului-deva-jid-31216)
+- **Location:** România
+- **Tags:** store
+- **Status:** scraped
 
 ### Consilier Vanzari Senior
 
@@ -84,20 +98,6 @@ _Generated: 2026-12-16T16:37:44.178Z_
 - **URL:** [https://cariere.metro.ro/job/lucrator-comercial-picker-departament-executie-livrari-metro-sibiu-in-soseaua-alba-iulia-79a-sibiu-jid-35227](https://cariere.metro.ro/job/lucrator-comercial-picker-departament-executie-livrari-metro-sibiu-in-soseaua-alba-iulia-79a-sibiu-jid-35227)
 - **Location:** România
 - **Tags:** store
-- **Status:** scraped
-
-### Agent Vanzari Horeca - judetul Caras Severin
-
-- **URL:** [https://cariere.metro.ro/job/agent-vanzari-horeca-judetul-caras-severin-in-calea-torontalului-timisoara-jid-34632](https://cariere.metro.ro/job/agent-vanzari-horeca-judetul-caras-severin-in-calea-torontalului-timisoara-jid-34632)
-- **Location:** România
-- **Tags:** sales force
-- **Status:** scraped
-
-### Coordonator Platformă Produse Alimentare Proaspete
-
-- **URL:** [https://cariere.metro.ro/job/coordonator-platforma-produse-alimentare-proaspete-in-soseaua-stefanesti-stefanestii-de-jos-jid-34220](https://cariere.metro.ro/job/coordonator-platforma-produse-alimentare-proaspete-in-soseaua-stefanesti-stefanestii-de-jos-jid-34220)
-- **Location:** România
-- **Tags:** logistics supply chain
 - **Status:** scraped
 
 ### LUCRATOR COMERCIAL
