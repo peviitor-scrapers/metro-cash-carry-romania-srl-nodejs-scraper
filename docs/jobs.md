@@ -10,11 +10,11 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 3, B-DUL THEODOR PALLADY, NR.51 N, CLĂDIREA C6. CORP A |
 | Website | [https://www.metro.ro](https://www.metro.ro) |
 | Careers | [https://cariere.metro.ro/jobs](https://cariere.metro.ro/jobs) |
-| Last Scraped | 2026-12-18 |
+| Last Scraped | 2026-12-19 |
 
 ## Current Job Listings (14)
 
-_Generated: 2026-12-18T11:53:34.829Z_
+_Generated: 2026-12-19T11:23:23.096Z_
 
 ### Agent Vanzari Horeca - judetul Caras Severin
 
