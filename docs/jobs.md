@@ -7,14 +7,21 @@
 | CIF | 8119423 |
 | Brand | METRO |
 | Status | activ |
-| Location | MUNICIPIUL BUCUREŞTI, SECTOR 3, B-DUL THEODOR PALLADY, NR.51 N, CLĂDIREA C6. CORP A |
+| Location | București |
 | Website | [https://www.metro.ro](https://www.metro.ro) |
 | Careers | [https://cariere.metro.ro/jobs](https://cariere.metro.ro/jobs) |
-| Last Scraped | 2026-12-20 |
+| Last Scraped | 2026-12-21 |
 
-## Current Job Listings (14)
+## Current Job Listings (12)
 
-_Generated: 2026-12-20T11:30:01.651Z_
+_Generated: 2026-12-21T14:00:34.205Z_
+
+### Content Development Specialist
+
+- **URL:** [https://cariere.metro.ro/job/content-development-specialist-in-bulevardul-theodor-pallady-bucuresti-jid-36066](https://cariere.metro.ro/job/content-development-specialist-in-bulevardul-theodor-pallady-bucuresti-jid-36066)
+- **Location:** România
+- **Tags:** marketing pr
+- **Status:** scraped
 
 ### Agent Vanzari Horeca - judetul Caras Severin
 
@@ -58,13 +65,6 @@ _Generated: 2026-12-20T11:30:01.651Z_
 - **Tags:** category management purchasing
 - **Status:** scraped
 
-### Commercial Assistant
-
-- **URL:** [https://cariere.metro.ro/job/commercial-assistant-in-bulevardul-theodor-pallady-bucuresti-jid-35887](https://cariere.metro.ro/job/commercial-assistant-in-bulevardul-theodor-pallady-bucuresti-jid-35887)
-- **Location:** România
-- **Tags:** category management purchasing
-- **Status:** scraped
-
 ### Consilier Vanzari Senior
 
 - **URL:** [https://cariere.metro.ro/job/consilier-vanzari-senior-in-dn2-280-nicolae-balcescu-jid-35731](https://cariere.metro.ro/job/consilier-vanzari-senior-in-dn2-280-nicolae-balcescu-jid-35731)
@@ -98,16 +98,4 @@ _Generated: 2026-12-20T11:30:01.651Z_
 - **URL:** [https://cariere.metro.ro/job/lucrator-comercial-picker-departament-executie-livrari-metro-sibiu-in-soseaua-alba-iulia-79a-sibiu-jid-35227](https://cariere.metro.ro/job/lucrator-comercial-picker-departament-executie-livrari-metro-sibiu-in-soseaua-alba-iulia-79a-sibiu-jid-35227)
 - **Location:** România
 - **Tags:** store
-- **Status:** scraped
-
-### LUCRATOR COMERCIAL
-
-- **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3453120](https://mediere.anofm.ro/app/module/mediere/job/3453120)
-- **Location:** SUCEAVA
-- **Status:** scraped
-
-### ELECTRICIAN ECHIPAMENTE ELECTRICE SI ENERGETICE
-
-- **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3453113](https://mediere.anofm.ro/app/module/mediere/job/3453113)
-- **Location:** România
 - **Status:** scraped
