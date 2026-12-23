@@ -7,14 +7,14 @@
 | CIF | 8119423 |
 | Brand | METRO |
 | Status | activ |
-| Location | București |
+| Location | MUNICIPIUL BUCUREŞTI, SECTOR 3, B-DUL THEODOR PALLADY, NR.51 N, CLĂDIREA C6. CORP A |
 | Website | [https://www.metro.ro](https://www.metro.ro) |
 | Careers | [https://cariere.metro.ro/jobs](https://cariere.metro.ro/jobs) |
-| Last Scraped | 2026-12-22 |
+| Last Scraped | 2026-12-23 |
 
 ## Current Job Listings (12)
 
-_Generated: 2026-12-22T13:21:04.945Z_
+_Generated: 2026-12-23T12:59:13.081Z_
 
 ### Content Development Specialist
 
