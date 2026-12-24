@@ -10,11 +10,11 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 3, B-DUL THEODOR PALLADY, NR.51 N, CLĂDIREA C6. CORP A |
 | Website | [https://www.metro.ro](https://www.metro.ro) |
 | Careers | [https://cariere.metro.ro/jobs](https://cariere.metro.ro/jobs) |
-| Last Scraped | 2026-12-23 |
+| Last Scraped | 2026-12-24 |
 
 ## Current Job Listings (12)
 
-_Generated: 2026-12-23T12:59:13.081Z_
+_Generated: 2026-12-24T13:06:00.396Z_
 
 ### Content Development Specialist
 
