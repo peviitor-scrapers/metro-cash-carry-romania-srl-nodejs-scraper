@@ -10,11 +10,11 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 3, B-DUL THEODOR PALLADY, NR.51 N, CLĂDIREA C6. CORP A |
 | Website | [https://www.metro.ro](https://www.metro.ro) |
 | Careers | [https://cariere.metro.ro/jobs](https://cariere.metro.ro/jobs) |
-| Last Scraped | 2026-12-27 |
+| Last Scraped | 2026-12-28 |
 
 ## Current Job Listings (12)
 
-_Generated: 2026-12-27T12:32:04.978Z_
+_Generated: 2026-12-28T15:23:50.570Z_
 
 ### Content Development Specialist
 
@@ -58,13 +58,6 @@ _Generated: 2026-12-27T12:32:04.978Z_
 - **Tags:** financiar
 - **Status:** scraped
 
-### Administrative Assistant (fixed-term)
-
-- **URL:** [https://cariere.metro.ro/job/administrative-assistant-fixed-term-in-bulevardul-theodor-pallady-bucuresti-jid-35886](https://cariere.metro.ro/job/administrative-assistant-fixed-term-in-bulevardul-theodor-pallady-bucuresti-jid-35886)
-- **Location:** România
-- **Tags:** category management purchasing
-- **Status:** scraped
-
 ### Consilier Vanzari Senior
 
 - **URL:** [https://cariere.metro.ro/job/consilier-vanzari-senior-in-dn2-280-nicolae-balcescu-jid-35731](https://cariere.metro.ro/job/consilier-vanzari-senior-in-dn2-280-nicolae-balcescu-jid-35731)
@@ -98,4 +91,11 @@ _Generated: 2026-12-27T12:32:04.978Z_
 - **URL:** [https://cariere.metro.ro/job/lucrator-comercial-picker-departament-executie-livrari-metro-sibiu-in-soseaua-alba-iulia-79a-sibiu-jid-35227](https://cariere.metro.ro/job/lucrator-comercial-picker-departament-executie-livrari-metro-sibiu-in-soseaua-alba-iulia-79a-sibiu-jid-35227)
 - **Location:** România
 - **Tags:** store
+- **Status:** scraped
+
+### Coordonator Platformă Produse Alimentare Proaspete
+
+- **URL:** [https://cariere.metro.ro/job/coordonator-platforma-produse-alimentare-proaspete-in-soseaua-stefanesti-stefanestii-de-jos-jid-34220](https://cariere.metro.ro/job/coordonator-platforma-produse-alimentare-proaspete-in-soseaua-stefanesti-stefanestii-de-jos-jid-34220)
+- **Location:** România
+- **Tags:** logistics supply chain
 - **Status:** scraped
