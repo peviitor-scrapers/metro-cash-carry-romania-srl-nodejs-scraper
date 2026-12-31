@@ -10,11 +10,11 @@
 | Location | București |
 | Website | [https://www.metro.ro](https://www.metro.ro) |
 | Careers | [https://cariere.metro.ro/jobs](https://cariere.metro.ro/jobs) |
-| Last Scraped | 2026-12-30 |
+| Last Scraped | 2026-12-31 |
 
 ## Current Job Listings (12)
 
-_Generated: 2026-12-30T13:32:43.285Z_
+_Generated: 2026-12-31T13:47:45.891Z_
 
 ### Content Development Specialist
 
